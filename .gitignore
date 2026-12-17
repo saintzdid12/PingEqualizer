@@ -1,0 +1,13 @@
+/target/
+/dist/
+/test-server/
+/.tools/
+/verification/*
+!/verification/PaperBridgeSmoke.java
+!/verification/paper-smoke-result.txt
+!/verification/README.md
+*.log
+*.uploading
+.idea/
+.vscode/
+*.iml

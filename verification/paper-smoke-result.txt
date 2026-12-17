@@ -1,0 +1,2 @@
+PASS: Paper 1.21.11 packet constructors, reply accessor, connection fields and CraftPlayer bridge.
+PASS: Paper runtime Netty netty-transport-4.2.7.Final.511cbac (repository: dirty); 10ms natural + 40ms added, bidirectional gameplay delay.

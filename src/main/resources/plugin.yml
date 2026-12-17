@@ -1,0 +1,13 @@
+name: PingEqualizer
+version: 1.0.0
+main: me.mpl.pingeq.PingEqualizer
+api-version: '1.21.11'
+description: Adds real gameplay latency up to a configured minimum.
+commands:
+  pingeq:
+    description: Ping equalization controls and measurements
+    usage: /pingeq <enable|disable|set ms|status|ping|check player>
+permissions:
+  pingeq.admin:
+    description: Enable, disable, set the minimum, and check individual players.
+    default: op

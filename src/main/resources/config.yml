@@ -1,0 +1,7 @@
+# Total round-trip latency to aim for. Players measured above this get no added delay.
+# Allowed range: 0-2000 milliseconds. No players are exempt, including staff.
+minimum-ping-ms: 50
+enabled: true
+# Per-player combined queued packet/event limit. Overflow disconnects that player
+# rather than dropping gameplay packets or allowing unbounded buffering.
+max-queued-events: 8192
